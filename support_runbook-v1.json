@@ -1,0 +1,23 @@
+{
+  "version": "after-sales-evidence-v1",
+  "entries": [
+    {
+      "id": "RUNBOOK-ACCESS-001",
+      "category": "technical",
+      "keywords": ["下载", "源码", "503", "access"],
+      "text": "课程访问或下载故障：记录发生时间、页面地址和非敏感错误编号；工作人员核对服务状态与用户权益。不得依据故障描述推断用户已购买。"
+    },
+    {
+      "id": "RUNBOOK-BILLING-001",
+      "category": "billing",
+      "keywords": ["账单", "支付", "billing"],
+      "text": "账单问题：记录订单号后四位和支付时间，交由有权限的工作人员核对支付渠道回执；不要根据模型建议直接退款。"
+    },
+    {
+      "id": "RUNBOOK-REVIEW-001",
+      "category": "account",
+      "keywords": [],
+      "text": "当前运行手册没有匹配条目。不要猜测政策或访问其他系统，请转人工核验并补充经批准的知识来源。"
+    }
+  ]
+}
